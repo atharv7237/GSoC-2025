@@ -12,7 +12,7 @@
 
 ## Abstract
 
-During **Google Summer of Code 2025**, my project focused on developing **Fate Protocol**, a decentralized perpetual prediction market operating continuously without expiration. The protocol replaces traditional order books with a **dual-vault mechanism** — where users trade *bullCoins* and *bearCoins* to speculate on market directions. This model enables perpetual trading, fair vault rebalancing, and fluid market participation.
+During **Google Summer of Code 2026**, my project focused on developing **Fate Protocol**, a decentralized perpetual prediction market operating continuously without expiration. The protocol replaces traditional order books with a **dual-vault mechanism** — where users trade *bullCoins* and *bearCoins* to speculate on market directions. This model enables perpetual trading, fair vault rebalancing, and fluid market participation.
 
 The project aimed to build a scalable, transparent, and gas-efficient prediction platform, integrating multiple oracle feeds and networks. The final deliverable included both the **smart contracts** and a **Next.js 15 frontend**, fully deployed and accessible to the public.
 
